@@ -6,6 +6,9 @@ From https://www.drupal.org/node/2208823#comment-8550141
 
 ### Featurizing content types 
 
+#### Fields
+Most content types should have an instance of field_media. This field is defined in `helm_page`.
+
 #### Feature structure
 ```
 helm_page

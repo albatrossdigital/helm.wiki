@@ -24,6 +24,7 @@ Permissions: edit own page content
 Permissions: edit any page content
 Permissions: delete own page content
 Permissions: delete any page content
+{ any taxonomy-related permissions }
 ```
 
 Main module variables (done in strongarm)

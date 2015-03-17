@@ -6,7 +6,7 @@ From https://www.drupal.org/node/2208823#comment-8550141
 
 ### Featurizing content types 
 
-Feature structure
+#### Feature structure
 ```
 helm_page
 --app
@@ -17,7 +17,7 @@ helm_page
 ----helm_page_content
 ```
 
-Main module permissions (done in defaultconfig)
+#### Main module permissions (done in defaultconfig)
 ```
 Permissions: create page content
 Permissions: edit own page content
@@ -27,7 +27,7 @@ Permissions: delete any page content
 { any taxonomy-related permissions }
 ```
 
-Main module variables (done in strongarm)
+#### Main module variables (done in strongarm)
 ```
 field_bundle_settings_node__page
 menu_options_page
@@ -47,7 +47,7 @@ Note: `node_options_page` should include the `moderation` value (this requires w
 ```
 
 
-Display module permissions (done in defaultconfig)
+#### Display module permissions (done in defaultconfig)
 ```
 Permissions: administer panelizer node page breadcrumbs
 Permissions: administer panelizer node page content

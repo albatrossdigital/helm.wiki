@@ -30,16 +30,14 @@ Permissions: delete any page content
 { any taxonomy-related permissions }
 ```
 
-#### Main module variables (done in defaultconfig)
+#### Main module variables (done in strongarm)
 ```
-Variables: field_bundle_settings_node__page
-Variables: menu_options_page
-Variables: menu_parent_page
-Variables: node_options_page
-Variables: node_preview_page
-Variables: node_submitted_page
-Variables: pathauto_node_page_pattern
-
+field_bundle_settings_node__page
+menu_options_page
+menu_parent_page
+node_options_page
+node_preview_page
+node_submitted_page
 ```
 Note: `node_options_page` should include the `moderation` value (this requires workbench_moderation to become visible):
 ```
@@ -49,7 +47,10 @@ Note: `node_options_page` should include the `moderation` value (this requires w
     2 => 'moderation',
   );
 ```
-
+#### Main module variables (done in defaultconfig)
+```
+Variables: pathauto_node_article_pattern
+```
 
 #### Display module permissions (done in defaultconfig)
 ```
